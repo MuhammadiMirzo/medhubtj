@@ -1,0 +1,188 @@
+{
+  "app": {
+    "name": "MEDHUB.TJ",
+    "description": "Centralized Medical Directory for Tajikistan"
+  },
+  "common": {
+    "search": "Search",
+    "filter": "Filter",
+    "sort": "Sort",
+    "clear": "Clear",
+    "save": "Save",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "back": "Back",
+    "next": "Next",
+    "done": "Done",
+    "loading": "Loading...",
+    "error": "Error",
+    "retry": "Retry",
+    "offline": "You're offline. Showing saved data.",
+    "noData": "No data available",
+    "noResults": "No results found"
+  },
+  "navigation": {
+    "home": "Home",
+    "search": "Search",
+    "map": "Map",
+    "favorites": "Favorites",
+    "appointments": "My Appointments",
+    "settings": "Settings",
+    "top": "Top"
+  },
+  "home": {
+    "title": "Find Medical Care",
+    "locationChip": "Use my location",
+    "quickFilters": "Quick Filters",
+    "topInstitutions": "Top Institutions",
+    "topDoctors": "Top Doctors",
+    "seeAll": "See All"
+  },
+  "search": {
+    "title": "Search",
+    "searchHint": "Search institutions, doctors...",
+    "filters": {
+      "title": "Filters",
+      "type": "Type",
+      "ownership": "Ownership",
+      "region": "Region",
+      "rating": "Minimum Rating",
+      "openNow": "Open Now",
+      "hasLocation": "Has Map Location"
+    },
+    "sort": {
+      "title": "Sort By",
+      "rating": "Rating",
+      "mostReviewed": "Most Reviewed",
+      "nearest": "Nearest"
+    },
+    "results": {
+      "institutions": "Institutions",
+      "doctors": "Doctors"
+    }
+  },
+  "map": {
+    "title": "Map",
+    "recenter": "Recenter",
+    "markerPreview": {
+      "viewProfile": "View Profile",
+      "directions": "Directions",
+      "save": "Save"
+    }
+  },
+  "institution": {
+    "details": "Details",
+    "departments": "Departments",
+    "services": "Services",
+    "doctors": "Doctors",
+    "contact": "Contact",
+    "stats": {
+      "doctors": "Doctors",
+      "patientsServed": "Patients Served",
+      "efficiency": "Efficiency"
+    },
+    "actions": {
+      "call": "Call",
+      "email": "Email",
+      "website": "Website",
+      "directions": "Directions",
+      "share": "Share"
+    }
+  },
+  "doctor": {
+    "experience": "Experience",
+    "years": "years",
+    "rating": "Rating",
+    "reviews": "reviews",
+    "schedule": "Schedule",
+    "available": "Available",
+    "notAvailable": "Not Available",
+    "requestAppointment": "Request Appointment"
+  },
+  "appointment": {
+    "title": "Appointment Request",
+    "form": {
+      "date": "Desired Date",
+      "time": "Desired Time",
+      "note": "Note (Optional)",
+      "submit": "Submit Request"
+    },
+    "status": {
+      "pending": "Pending",
+      "accepted": "Accepted",
+      "rejected": "Rejected"
+    },
+    "timeline": {
+      "submitted": "Request Submitted",
+      "accepted": "Request Accepted",
+      "rejected": "Request Rejected"
+    }
+  },
+  "auth": {
+    "patientRegistration": "Patient Registration",
+    "fullName": "Full Name",
+    "phoneOrEmail": "Phone or Email",
+    "preferredLanguage": "Preferred Language",
+    "register": "Register"
+  },
+  "favorites": {
+    "title": "Favorites",
+    "empty": "No favorites yet",
+    "emptySubtitle": "Save institutions and doctors to see them here"
+  },
+  "top": {
+    "title": "Top Rated",
+    "hospitals": "Top Hospitals",
+    "clinics": "Top Clinics",
+    "doctors": "Top Doctors"
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Language",
+    "theme": "Theme",
+    "themeSystem": "System",
+    "themeLight": "Light",
+    "themeDark": "Dark",
+    "permissions": "Permissions",
+    "about": "About",
+    "privacy": "Privacy Policy",
+    "version": "Version"
+  },
+  "onboarding": {
+    "slide1": {
+      "title": "Find Medical Care",
+      "subtitle": "Search and discover verified medical institutions and doctors across Tajikistan"
+    },
+    "slide2": {
+      "title": "Browse on Map",
+      "subtitle": "View medical facilities on an interactive map with your location"
+    },
+    "slide3": {
+      "title": "Book Appointments",
+      "subtitle": "Request appointments with doctors easily and track your requests"
+    },
+    "skip": "Skip",
+    "getStarted": "Get Started"
+  },
+  "filters": {
+    "type": {
+      "hospital": "Hospital",
+      "clinic": "Clinic",
+      "lab": "Laboratory",
+      "other": "Other"
+    },
+    "ownership": {
+      "state": "State",
+      "private": "Private"
+    }
+  },
+  "weekdays": {
+    "monday": "Monday",
+    "tuesday": "Tuesday",
+    "wednesday": "Wednesday",
+    "thursday": "Thursday",
+    "friday": "Friday",
+    "saturday": "Saturday",
+    "sunday": "Sunday"
+  }
+}
